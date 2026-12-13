@@ -183,9 +183,9 @@ vim.keymap.set(
 vim.keymap.set(
  "n",
  "<leader>d",
- "<cmd>cd %:h<CR>",
+ "<cmd>bcd %:h<CR>",
  -- printing current dir no longer necessary because of vim.o.statusline = "%f %h%m%r %{getcwd()}" on line 9
- --"<cmd>cd %:h<CR><cmd>pwd<CR>",
+ --"<cmd>bcd %:h<CR><cmd>pwd<CR>",
  { desc = "Set current directory same as current file" }
 )
 -- { n-mode <leader>l } List files in current dir (hidden included) 
@@ -245,7 +245,7 @@ vim.api.nvim_create_autocmd("TextYankPost", {
   desc = "Highlight when yanking (copying) text",
   group = vim.api.nvim_create_augroup("kickstart-highlight-yank", { clear = true }),
   callback = function()
-    vim.hl.on_yank()
+    vim.hl.hl_op()
   end,
 })
 -- Automatically save and load view (folds, cursor position, etc.)
