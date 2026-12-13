@@ -9,7 +9,19 @@
 -- K open link
 -- gf open text as file path
 -- gx link
-
+-- gn set next search with visual selection
+-- * to search for word under cursor
+--------------------
+--- MULTICURSORS ---
+--- ----------------
+-- Q add cursor
+-- zq[motion] add cursor on motion
+-- q= toggle follow mode for cursor
+-- Ctrl-L clear cursor
+-- ]/[ C next/previous cursor
+-- gQ restore previous multicursor session
+-- g Ctrl-A insert ascending numbers
+-- *zqgn (search word under cursor, add cursor on gn motion) set multicursor on all instances of current word
 
 -- start vim options
 --
